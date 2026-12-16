@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relic Play Game Requests</title>
+<meta name="description" content="The games Relic Play players most want fixed, by votes from the app.">
+<link rel="icon" href="../icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- data-api: the community server's address (spec 41 Part A). Set it before publishing; while it
+     is empty the page says the list couldn't load. -->
+<main id="requests" data-api="">
+  <header class="site"><img src="../icon.png" alt=""><a href="../">Relic Play</a></header>
+  <h1>Game requests</h1>
+  <p>The games players most want fixed, counted from votes in the app. Each device gets one vote per game.</p>
+  <p class="note-box">Vote in the app: open a game that doesn't work yet and tap Vote.</p>
+
+  <dl class="store-legend" aria-label="Where the votes come from">
+    <div><dt><span class="swatch steam"></span></dt><dd>Steam</dd></div>
+    <div><dt><span class="swatch gog"></span></dt><dd>GOG</dd></div>
+    <div><dt><span class="swatch itch"></span></dt><dd>itch.io</dd></div>
+    <div><dt><span class="swatch phone"></span></dt><dd>From the phone</dd></div>
+  </dl>
+
+  <label class="search" for="search">Search games
+    <input id="search" type="search" placeholder="Game name" autocomplete="off" disabled>
+  </label>
+
+  <p id="state" class="muted" role="status">Loading the list…</p>
+  <noscript><p class="muted">The list needs JavaScript.</p></noscript>
+
+  <div class="table-wrap">
+    <table class="requests" id="table" hidden>
+      <thead>
+        <tr><th scope="col">#</th><th scope="col">Game</th><th scope="col">Votes</th><th scope="col">Where votes come from</th><th scope="col">Most common problem</th><th scope="col">Status</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p id="none" class="muted" hidden>No games match your search.</p>
+
+  <p id="local" class="muted" hidden></p>
+  <p id="updated" class="muted small" hidden></p>
+
+  <h2>How it works</h2>
+  <ul>
+    <li>Votes count once per device and game. Grey "unverified" votes come from devices that couldn't confirm they run the App Store app, and are counted apart.</li>
+    <li>Games you added yourself from the phone are only counted together, never by name.</li>
+    <li>What you type in a problem report is never shown here or anywhere else.</li>
+    <li>See also the <a href="../compatibility/">games we have tested</a>.</li>
+  </ul>
+  <p class="muted small">Game names are trademarks of their respective owners. Relic Play is not affiliated with or endorsed by them, and no games are included with the app.</p>
+</main>
+<footer><a href="../support/">Support</a> · <a href="../privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></footer>
+<script src="requests.js" defer></script>
+</body>
+</html>
