@@ -122,7 +122,7 @@
     var title = text(game.title, 120);
     tr.setAttribute("data-search", fold(title));
     tr.appendChild(el("td", "rank", String(rank)));
-    tr.appendChild(el("td", "game", title));
+    tr.appendChild(el("td", "title", title));
 
     var votes = el("td", "votes");
     votes.appendChild(el("span", "count", num(game.votes).toLocaleString("en")));

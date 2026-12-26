@@ -73,7 +73,7 @@ code { background: var(--panel); border: 1px solid var(--rule); border-radius: 6
 .requests th { text-align: left; color: var(--muted); font-size: 14px; font-weight: 600; padding: 8px 8px; border-bottom: 1px solid var(--rule); }
 .requests td { padding: 10px 8px; border-bottom: 1px solid var(--rule); vertical-align: middle; }
 .requests td.rank { color: var(--muted); width: 2.5em; }
-.requests td.game { font-weight: 700; overflow-wrap: anywhere; }
+.requests td.title { font-weight: 700; overflow-wrap: anywhere; }
 .requests td.votes { white-space: nowrap; }
 .requests td.votes .count { font-weight: 700; }
 .requests .unverified { display: block; color: var(--muted); font-size: 13px; }
@@ -92,7 +92,7 @@ code { background: var(--panel); border: 1px solid var(--rule); border-radius: 6
   .requests tr[hidden] { display: none; }
   .requests td { padding: 0; border: 0; }
   .requests td.rank { grid-row: 1 / span 3; }
-  .requests td.game { grid-column: 2; }
+  .requests td.title { grid-column: 2; }
   .requests td.votes { grid-column: 3; text-align: right; }
   .requests td.stores { grid-column: 2 / 4; min-width: 0; align-self: center; }
   .requests td.problem { grid-column: 2; font-size: 14px; }
