@@ -1,4 +1,4 @@
-// Game requests (spec 41 Part F): builds the table from the community server's
+// Game requests: builds the table from the community server's
 // GET /v1/leaderboard. Every value goes in as text, never as HTML. Without the server, the page
 // says the list couldn't load and stays whole.
 (function () {
